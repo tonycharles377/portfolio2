@@ -26,14 +26,18 @@ a, .btn {
 }
 
 /*DESKTOP NAV*/
-nav, .nav-links {
+#desktop-nav, .nav-links {
     display: flex;
 }
 
-nav {
+#desktop-nav {
     justify-content: space-around;
-    height: 17vh;
+    height: 14vh;
+    width: 100%;
     place-items: center;
+    position: sticky;
+    top: 0;
+    background-color:aliceblue;
 }
 
 .nav-links {
@@ -263,11 +267,9 @@ section {
 }
 
 /*ABOUT SECTION*/
-
 #about {
-    position: relative;
+    
 }
-
 .about-containers {
     gap: 2rem;
     margin-bottom: 2rem;
