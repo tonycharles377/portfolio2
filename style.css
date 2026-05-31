@@ -150,7 +150,15 @@ a:hover {
 
 /*SECTION*/
 
-section {
+section:not(#profile) {
+    padding-top: 16vh;
+    height: 96vh;
+    margin: 0 10rem;
+    box-sizing: border-box;
+    min-height: fit-content;
+}
+
+#profile {
     padding-top: 4vh;
     height: 96vh;
     margin: 0 10rem;
