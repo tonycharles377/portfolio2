@@ -38,6 +38,7 @@ a, .btn {
     position: sticky;
     top: 0;
     background-color:aliceblue;
+    z-index: 100;
 }
 
 .nav-links {
@@ -268,7 +269,7 @@ section {
 
 /*ABOUT SECTION*/
 #about {
-    
+    position: relative;  
 }
 .about-containers {
     gap: 2rem;
